@@ -1,0 +1,218 @@
+[
+  {
+    "ts": "2026-05-26T09:15:00",
+    "ticket": "JIRA-2401",
+    "agent": "Router",
+    "thought": "Need to handle Router & Handoff step 1",
+    "action": "Router.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00.095000",
+    "ticket": "JIRA-2401",
+    "agent": "FraudSpecialist",
+    "thought": "Need to handle Router & Handoff step 2",
+    "action": "FraudSpecialist.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00.190000",
+    "ticket": "JIRA-2401",
+    "agent": "AMLSpecialist",
+    "thought": "Need to handle Router & Handoff step 3",
+    "action": "AMLSpecialist.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00.285000",
+    "ticket": "JIRA-2401",
+    "agent": "SanctionsSpecialist",
+    "thought": "Need to handle Router & Handoff step 4",
+    "action": "SanctionsSpecialist.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00",
+    "ticket": "JIRA-2402",
+    "agent": "Orchestrator",
+    "thought": "Need to handle Orchestrator\u2013Worker step 1",
+    "action": "Orchestrator.execute()",
+    "observation": "completed in 10250ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:10.250000",
+    "ticket": "JIRA-2402",
+    "agent": "PatternDetector",
+    "thought": "Need to handle Orchestrator\u2013Worker step 2",
+    "action": "PatternDetector.execute()",
+    "observation": "completed in 10250ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:20.500000",
+    "ticket": "JIRA-2402",
+    "agent": "EvidenceGatherer",
+    "thought": "Need to handle Orchestrator\u2013Worker step 3",
+    "action": "EvidenceGatherer.execute()",
+    "observation": "completed in 10250ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:30.750000",
+    "ticket": "JIRA-2402",
+    "agent": "SARDrafter",
+    "thought": "Need to handle Orchestrator\u2013Worker step 4",
+    "action": "SARDrafter.execute()",
+    "observation": "completed in 10250ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00",
+    "ticket": "JIRA-2403",
+    "agent": "Generator",
+    "thought": "Need to handle Evaluator\u2013Optimizer step 1",
+    "action": "Generator.execute()",
+    "observation": "completed in 12800ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:12.800000",
+    "ticket": "JIRA-2403",
+    "agent": "Evaluator",
+    "thought": "Need to handle Evaluator\u2013Optimizer step 2",
+    "action": "Evaluator.execute()",
+    "observation": "completed in 12800ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:25.600000",
+    "ticket": "JIRA-2403",
+    "agent": "Generator",
+    "thought": "Need to handle Evaluator\u2013Optimizer step 3",
+    "action": "Generator.execute()",
+    "observation": "completed in 12800ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:38.400000",
+    "ticket": "JIRA-2403",
+    "agent": "Evaluator",
+    "thought": "Need to handle Evaluator\u2013Optimizer step 4",
+    "action": "Evaluator.execute()",
+    "observation": "completed in 12800ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:51.200000",
+    "ticket": "JIRA-2403",
+    "agent": "Generator",
+    "thought": "Need to handle Evaluator\u2013Optimizer step 5",
+    "action": "Generator.execute()",
+    "observation": "completed in 12800ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:16:04",
+    "ticket": "JIRA-2403",
+    "agent": "Evaluator",
+    "thought": "Scoring across 4 iterations",
+    "action": "rubric.apply()",
+    "observation": "scores=[7.46, 7.71, 8.17, 8.56] \u2192 converged at 8.9"
+  },
+  {
+    "ts": "2026-05-26T09:15:00",
+    "ticket": "JIRA-2404",
+    "agent": "SanctionsCheck",
+    "thought": "Need to handle Parallel Fan-Out step 1",
+    "action": "SanctionsCheck.execute()",
+    "observation": "completed in 9666ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:09.666000",
+    "ticket": "JIRA-2404",
+    "agent": "AdverseMediaCheck",
+    "thought": "Need to handle Parallel Fan-Out step 2",
+    "action": "AdverseMediaCheck.execute()",
+    "observation": "completed in 9666ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:19.332000",
+    "ticket": "JIRA-2404",
+    "agent": "UBOCheck",
+    "thought": "Need to handle Parallel Fan-Out step 3",
+    "action": "UBOCheck.execute()",
+    "observation": "completed in 9666ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:28.998000",
+    "ticket": "JIRA-2404",
+    "agent": "PEPCheck",
+    "thought": "Need to handle Parallel Fan-Out step 4",
+    "action": "PEPCheck.execute()",
+    "observation": "completed in 9666ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:38.664000",
+    "ticket": "JIRA-2404",
+    "agent": "LitigationCheck",
+    "thought": "Need to handle Parallel Fan-Out step 5",
+    "action": "LitigationCheck.execute()",
+    "observation": "completed in 9666ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:48.330000",
+    "ticket": "JIRA-2404",
+    "agent": "Aggregator",
+    "thought": "Need to handle Parallel Fan-Out step 6",
+    "action": "Aggregator.execute()",
+    "observation": "completed in 9666ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00",
+    "ticket": "JIRA-2405",
+    "agent": "Orchestrator",
+    "thought": "Need to handle Full Multi-Agent (Orchestrator + Specialists + Evaluator) step 1",
+    "action": "Orchestrator.execute()",
+    "observation": "completed in 60000ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:16:00",
+    "ticket": "JIRA-2405",
+    "agent": "Scout",
+    "thought": "Need to handle Full Multi-Agent (Orchestrator + Specialists + Evaluator) step 2",
+    "action": "Scout.execute()",
+    "observation": "completed in 60000ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:17:00",
+    "ticket": "JIRA-2405",
+    "agent": "Analyst",
+    "thought": "Need to handle Full Multi-Agent (Orchestrator + Specialists + Evaluator) step 3",
+    "action": "Analyst.execute()",
+    "observation": "completed in 60000ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:18:00",
+    "ticket": "JIRA-2405",
+    "agent": "Risk",
+    "thought": "Need to handle Full Multi-Agent (Orchestrator + Specialists + Evaluator) step 4",
+    "action": "Risk.execute()",
+    "observation": "completed in 60000ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:19:00",
+    "ticket": "JIRA-2405",
+    "agent": "Writer",
+    "thought": "Need to handle Full Multi-Agent (Orchestrator + Specialists + Evaluator) step 5",
+    "action": "Writer.execute()",
+    "observation": "completed in 60000ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:20:00",
+    "ticket": "JIRA-2405",
+    "agent": "Evaluator",
+    "thought": "Need to handle Full Multi-Agent (Orchestrator + Specialists + Evaluator) step 6",
+    "action": "Evaluator.execute()",
+    "observation": "completed in 60000ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:21:00",
+    "ticket": "JIRA-2405",
+    "agent": "Evaluator",
+    "thought": "Scoring across 2 iterations",
+    "action": "rubric.apply()",
+    "observation": "scores=[7.78, 8.17] \u2192 converged at 9.2"
+  }
+]

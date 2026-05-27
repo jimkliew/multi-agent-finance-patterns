@@ -1,0 +1,117 @@
+[
+  {
+    "id": "JIRA-2401",
+    "pattern": "Router & Handoff",
+    "title": "Real-time wire fraud detection on >$1M transfers",
+    "agents": [
+      "Router",
+      "FraudSpecialist",
+      "AMLSpecialist",
+      "SanctionsSpecialist"
+    ],
+    "volume_per_day": 8400,
+    "single_ms": 4200,
+    "multi_ms": 380,
+    "speedup_x": 11.1,
+    "single_cost_usd": 0.42,
+    "multi_cost_usd": 0.08,
+    "iterations": 1,
+    "human_gate": "SAR filing & account freeze require human approval",
+    "kpi_name": "False-positive rate",
+    "single_kpi": 0.187,
+    "multi_kpi": 0.041
+  },
+  {
+    "id": "JIRA-2402",
+    "pattern": "Orchestrator\u2013Worker",
+    "title": "AML/SAR auto-draft for suspicious transaction patterns",
+    "agents": [
+      "Orchestrator",
+      "PatternDetector",
+      "EvidenceGatherer",
+      "SARDrafter"
+    ],
+    "volume_per_day": 240,
+    "single_ms": 188000,
+    "multi_ms": 41000,
+    "speedup_x": 4.6,
+    "single_cost_usd": 4.8,
+    "multi_cost_usd": 1.95,
+    "iterations": 1,
+    "human_gate": "BSA officer reviews & signs every SAR before FinCEN submission",
+    "kpi_name": "Analyst review time (min)",
+    "single_kpi": 47.0,
+    "multi_kpi": 11.5
+  },
+  {
+    "id": "JIRA-2403",
+    "pattern": "Evaluator\u2013Optimizer",
+    "title": "SMB credit underwriting memo (loans <$500K)",
+    "agents": [
+      "Generator",
+      "Evaluator",
+      "Generator",
+      "Evaluator",
+      "Generator"
+    ],
+    "volume_per_day": 95,
+    "single_ms": 92000,
+    "multi_ms": 64000,
+    "speedup_x": 1.4,
+    "single_cost_usd": 2.1,
+    "multi_cost_usd": 3.4,
+    "iterations": 4,
+    "human_gate": "Credit officer signs every decision; AI never auto-approves",
+    "kpi_name": "Credit-memo quality (1\u201310)",
+    "single_kpi": 6.4,
+    "multi_kpi": 8.9
+  },
+  {
+    "id": "JIRA-2404",
+    "pattern": "Parallel Fan-Out",
+    "title": "Enhanced KYC for new corporate clients",
+    "agents": [
+      "SanctionsCheck",
+      "AdverseMediaCheck",
+      "UBOCheck",
+      "PEPCheck",
+      "LitigationCheck",
+      "Aggregator"
+    ],
+    "volume_per_day": 60,
+    "single_ms": 312000,
+    "multi_ms": 58000,
+    "speedup_x": 5.4,
+    "single_cost_usd": 6.2,
+    "multi_cost_usd": 6.8,
+    "iterations": 1,
+    "human_gate": "Compliance approves onboarding; AI surfaces, humans decide",
+    "kpi_name": "Coverage of risk sources",
+    "single_kpi": 0.62,
+    "multi_kpi": 0.97
+  },
+  {
+    "id": "JIRA-2405",
+    "pattern": "Full Multi-Agent (Orchestrator + Specialists + Evaluator)",
+    "title": "Q3 earnings call \u2192 IC investment memo",
+    "agents": [
+      "Orchestrator",
+      "Scout",
+      "Analyst",
+      "Risk",
+      "Writer",
+      "Evaluator"
+    ],
+    "volume_per_day": 12,
+    "single_ms": 2700000,
+    "multi_ms": 360000,
+    "speedup_x": 7.5,
+    "single_cost_usd": 8.4,
+    "multi_cost_usd": 3.2,
+    "iterations": 2,
+    "human_gate": "PM reviews before publication to research portal",
+    "kpi_name": "Memo quality (Sr. analyst grade)",
+    "single_kpi": 7.1,
+    "multi_kpi": 9.2
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "ts": "2026-05-26T09:15:00",
+    "ticket": "JIRA-2401",
+    "agent": "Router",
+    "thought": "Need to handle Router & Handoff step 1",
+    "action": "Router.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00.095000",
+    "ticket": "JIRA-2401",
+    "agent": "FraudSpecialist",
+    "thought": "Need to handle Router & Handoff step 2",
+    "action": "FraudSpecialist.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00.190000",
+    "ticket": "JIRA-2401",
+    "agent": "AMLSpecialist",
+    "thought": "Need to handle Router & Handoff step 3",
+    "action": "AMLSpecialist.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  },
+  {
+    "ts": "2026-05-26T09:15:00.285000",
+    "ticket": "JIRA-2401",
+    "agent": "SanctionsSpecialist",
+    "thought": "Need to handle Router & Handoff step 4",
+    "action": "SanctionsSpecialist.execute()",
+    "observation": "completed in 95ms; emitted output to shared state"
+  }
+]
