@@ -6,7 +6,8 @@ Simulates 5 Jira tickets, each mapped to one of the 5 patterns from the lecture.
 Logs every Thought / Action / Observation per agent (slide 11: 'Lost provenance' guardrail).
 Produces JSON log files for the dashboard and a summary.
 """
-import json, random, time
+import json
+import random
 from datetime import datetime, timedelta
 from pathlib import Path
 
